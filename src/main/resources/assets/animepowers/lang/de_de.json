@@ -1,0 +1,24 @@
+{
+  "key.categories.animepowers": "Anime Powers",
+  "key.animepowers.activate_power": "Gewählte Power an/aus",
+  "key.animepowers.power_wheel": "Power Wheel (halten)",
+
+  "screen.animepowers.power_wheel": "Power Wheel",
+  "wheel.animepowers.choose": "Loslassen oder klicken",
+  "wheel.animepowers.selected": "Ausgewählt",
+  "wheel.animepowers.locked": "Bald verfügbar",
+  "wheel.animepowers.none_selected": "Keine Power",
+
+  "power.animepowers.fire_wings": "Fire Wings",
+  "power.animepowers.rasengan": "Rasengan",
+  "power.animepowers.locked": "Gesperrt",
+
+  "hud.animepowers.none": "Keine Power - %s halten",
+  "hud.animepowers.ready": "Bereit",
+  "hud.animepowers.active": "Aktiv",
+  "hud.animepowers.cooldown": "Lädt: %s s",
+
+  "message.animepowers.cooldown": "%s lädt noch auf: %s s",
+  "message.animepowers.no_power": "Keine Power gewählt! Halte %s, um das Power Wheel zu öffnen.",
+  "message.animepowers.locked": "Diese Power ist noch nicht verfügbar."
+}
